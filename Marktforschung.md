@@ -45,7 +45,7 @@
 * Produkte
   * gH tree engine - automated tree extraction (Punktwolkenklassifikation)
   * greeHill - Kartendarstellung, 3d-Darstellung und Auflistung
-* When not traveling to projects abroad, we are all working remotely from different places like Gemarny: Bonn, Krefeld, **Dresden**, Munich
+**Dresden**, Munich
 
 ## Fazit
 Bisher nicht gefunden: ML-based objekt classifation
