@@ -1,3 +1,17 @@
+## Kunden
+### Staatsbetrieb Sachsenforst
+* 
+* TL;DR: staatl. finanzierter Berater & kostenpflichtiger Betreuer für Waldbesitzer; Waldwirt & Förderer
+* Mitarbeiter:
+* Kunden:
+* Skills
+  * Mediation: Besitzübergreifende Zusammenarbeit und Forstbetriebsgemeinschaften
+  * Webmapping: Eigentumsgrenzen
+  * Ausbildung: Waldarbeiter, Artikel in der "Waldpost" (Biologie, Natur- & Katastrophen- & Arbeitsschutz, Forstplanung & Pflege & Wild, Ertragsrechnung, Rechtsaufklärung, Verkehr & Infrastruktur)
+  * Vermittlung von Waldarbeitern (Förster, Jäger, ...)
+  * Monitoring: Waldportal
+* Website: https://www.sbs.sachsen.de/index.html
+
 ## Konkurrenz
 ### OpenForests UG (haftungsbeschränkt)
 * Moerser Straße 171, 47803 Krefeld, Germany, contact@openforests.com, Skype: Openforests, +49 2151 987 9656
