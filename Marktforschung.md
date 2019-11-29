@@ -3,6 +3,7 @@
 * Moerser Straße 171, 47803 Krefeld, Germany, contact@openforests.com, Skype: Openforests, +49 2151 987 9656
 * TL;DR: Software, Forschung, Nachhaltigkeit (Diversität) für große Waldgebiete im In- und Ausland; 
 * Mitarbeiter: 9
+* Kunden: IISD, WWF, RUNA foundation, WorldVision, Thünen, TU-Dresden, Reserva Faia Brava, BCP, sourth pole group, WeForest, giz, Komaza, ourpiece, maximpact, Transumanica Natureza, BaumInvest Querdenker GmbH
 * Skills
   * Photogrammetry
   * Land cover classification
@@ -13,8 +14,6 @@
   * Hosting
   * Data integration
   * Story telling
-* Kunden
-  * Private Waldbesitzer und gespendete Projekte
 * Marketing
   * Eigene Spendenplattform
   * Web: https://openforests.com/
@@ -33,6 +32,7 @@
 * greeHill Solutions Kft., Verejték utca 3, H-1118 Budapest; greeHill Pte. Ltd. 30 Cecil Street #19-08, Prudential Tower, Singapore 049712
 * TL;DR: Planung und Analyse urbaner Räume; Fokus auf Baumgruppen.
 * Mitarbeiter: 9
+* Kunden: ?
 * Skills
   * Climate modeling
   * Tree allocation/inventory
