@@ -1,3 +1,3 @@
 Welcome to the treewurst-frontend wiki!
 
-[Marktforschung]
+[Marktforschung](marktforschung)
