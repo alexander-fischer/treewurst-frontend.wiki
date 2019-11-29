@@ -1,9 +1,9 @@
 ## Konkurrenz
 ### OpenForests UG (haftungsbeschränkt)
 * Moerser Straße 171, 47803 Krefeld, Germany, contact@openforests.com, Skype: Openforests, +49 2151 987 9656
-* TL;DR: Software, Forschung, Nachhaltigkeit (Diversität) für große Waldgebiete im In- und Ausland; 
+* TL;DR: Software, Forschung, Nachhaltigkeit (Diversität) für große Waldgebiete im In- und Ausland
 * Mitarbeiter: 9
-* Kunden: IISD, WWF, RUNA foundation, WorldVision, Thünen, TU-Dresden, Reserva Faia Brava, BCP, sourth pole group, WeForest, giz, Komaza, ourpiece, maximpact, Transumanica Natureza, BaumInvest Querdenker GmbH
+* Kunden: IISD, WWF, RUNA foundation, WorldVision, Thünen, TU-Dresden, Reserva Faia Brava, BCP, sourth pole group, WeForest, giz, Komaza, ourpiece, maximpact, Transumanica Natureza, BaumInvest Querdenker GmbH, Sachsenforst, Foundation BioDiversa, fairventures worldwide, World Forestry
 * Skills
   * Photogrammetry
   * Land cover classification
