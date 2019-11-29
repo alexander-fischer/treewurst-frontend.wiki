@@ -1,4 +1,4 @@
-## Kunden
+## Konkurrenz
 ### Staatsbetrieb Sachsenforst
 * Staatsbetrieb Sachsenforst, Bonnewitzer Str. 34, 01796 Pirna OT Graupa, 03501 542-338
 * TL;DR: zentrale Anlaufstelle der Waldbesitzer für kostenfreie Beratung & kostenpflichtige Betreuung; Waldwirt & Förderer
@@ -13,7 +13,6 @@
   * Vermittlung von Waldarbeitern (Förster, Jäger, ...)
 * Website: https://www.sbs.sachsen.de/index.html
 
-## Konkurrenz
 ### OpenForests UG (haftungsbeschränkt)
 * Moerser Straße 171, 47803 Krefeld, Germany, contact@openforests.com, Skype: Openforests, +49 2151 987 9656
 * TL;DR: Software, Forschung, Nachhaltigkeit (Diversität) für große Waldgebiete im In- und Ausland
