@@ -1,15 +1,16 @@
 ## Kunden
 ### Staatsbetrieb Sachsenforst
-* 
+* Staatsbetrieb Sachsenforst, Bonnewitzer Str. 34, 01796 Pirna OT Graupa, 03501 542-338
 * TL;DR: staatl. finanzierter Berater & kostenpflichtiger Betreuer für Waldbesitzer; Waldwirt & Förderer
 * Mitarbeiter:
-* Kunden:
+* Kunden: Waldbesitzer, Zusammenarbeit mit LfULG, LTV, BfUL, BfUL, SGV, LANU
 * Skills
   * Mediation: Besitzübergreifende Zusammenarbeit und Forstbetriebsgemeinschaften
   * Webmapping: Eigentumsgrenzen
+  * Monitoring: Waldportal
+* Produkte
   * Ausbildung: Waldarbeiter, Artikel in der "Waldpost" (Biologie, Natur- & Katastrophen- & Arbeitsschutz, Forstplanung & Pflege & Wild, Ertragsrechnung, Rechtsaufklärung, Verkehr & Infrastruktur)
   * Vermittlung von Waldarbeitern (Förster, Jäger, ...)
-  * Monitoring: Waldportal
 * Website: https://www.sbs.sachsen.de/index.html
 
 ## Konkurrenz
